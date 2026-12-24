@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2026-12-07",
+    "category": "其他",
+    "amount": 2.0,
+    "note": "洗衣机"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "餐饮",
+    "amount": 348.0,
+    "note": "y"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "交通",
+    "amount": 90.1,
+    "note": "滴滴"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "交通",
+    "amount": 28.4,
+    "note": "滴滴"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "其他",
+    "amount": 50.0,
+    "note": "购物"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "其他",
+    "amount": 23.8,
+    "note": "学超购物"
+  },
+  {
+    "date": "2026-11-22",
+    "category": "学习",
+    "amount": 39.0,
+    "note": "WPS"
+  },
+  {
+    "date": "2026-11-22",
+    "category": "交通",
+    "amount": 1060.0,
+    "note": "机票"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "餐饮",
+    "amount": 16.0,
+    "note": "南区食堂"
+  }
+]
